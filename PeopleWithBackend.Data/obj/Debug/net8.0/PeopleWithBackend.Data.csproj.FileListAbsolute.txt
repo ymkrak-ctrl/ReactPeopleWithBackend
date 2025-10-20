@@ -1,0 +1,15 @@
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\bin\Debug\net8.0\PeopleWithBackend.Data.deps.json
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\bin\Debug\net8.0\PeopleWithBackend.Data.runtimeconfig.json
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\bin\Debug\net8.0\PeopleWithBackend.Data.dll
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\bin\Debug\net8.0\PeopleWithBackend.Data.pdb
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.csproj.AssemblyReference.cache
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.AssemblyInfoInputs.cache
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.AssemblyInfo.cs
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.csproj.CoreCompileInputs.cache
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.dll
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\refint\PeopleWithBackend.Data.dll
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.pdb
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.genruntimeconfig.cache
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\ref\PeopleWithBackend.Data.dll
+C:\Users\jakek\source\repos\PeopleWithBackend\PeopleWithBackend.Data\obj\Debug\net8.0\PeopleWithBackend.Data.sourcelink.json
